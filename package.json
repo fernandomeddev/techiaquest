@@ -1,0 +1,19 @@
+{
+  "name": "tech-ia-quest",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Aplicacao Full Stack + IA para perguntas respondidas somente com base em um texto-base.",
+  "scripts": {
+    "dev": "concurrently \"npm run dev --workspace backend\" \"npm run dev --workspace frontend\"",
+    "build": "npm run build --workspace backend && npm run build --workspace frontend",
+    "start": "npm run start --workspace backend",
+    "test": "npm run test --workspace backend"
+  },
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
